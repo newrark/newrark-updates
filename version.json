@@ -1,25 +1,25 @@
 {
-  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
+  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/vlc-3.0.24-win64-revised-20261208144913.exe",
   "changelog": "lkjl",
   "release_date": "2026-11-08",
   "version": "3.6",
-  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
-  "size_mb": 93.17,
+  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/vlc-3.0.24-win64-revised-20261208144913.exe",
+  "size_mb": 44.13,
   "staged_versions": [
     {
-      "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
+      "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/vlc-3.0.24-win64-revised-20261208144913.exe",
       "changelog": "lkjl",
       "release_date": "2026-11-08",
       "date": "2026-11-08 17:53:48",
       "version": "3.6",
-      "signature": "BefGwVadurvXVTpJKescoiiaj5uuPL3KjLaY9qZ9c1MgqSlMLt8LsEv09dRBnuIjHw43auwMKhJZ7lVpAFSfDQ==",
-      "size_mb": 93.17,
-      "installer_changed_at": "2026-12-08 14:47:32",
-      "hash": "7b0866dde2c0d0f37fa33cc6bbd23f30e024653b378eba5df804068cd8a9afef"
+      "signature": "cNittO844ujMaxBrb53As6wUJey7lGaNo02xjiEpGdj0QAn/RGye76+dI/+XYGwQtJBX/hXtzGdDRM4wzmtoCg==",
+      "size_mb": 44.13,
+      "installer_changed_at": "2026-12-08 14:49:30",
+      "hash": "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3"
     }
   ],
-  "hash": "7b0866dde2c0d0f37fa33cc6bbd23f30e024653b378eba5df804068cd8a9afef",
-  "signature": "BefGwVadurvXVTpJKescoiiaj5uuPL3KjLaY9qZ9c1MgqSlMLt8LsEv09dRBnuIjHw43auwMKhJZ7lVpAFSfDQ==",
-  "manifest_sig": "p9LuSEXSr5uErM1/t94LNOVM6sRjptGrehviPDLi8gPydtk60eCI3F7tbyfitmroDis/Cn9fNiStQNFOzRikCg==",
+  "hash": "d711e1e1fe52052748c39080c7dce63f6b7e4c315efedf1774a3f1957b782ff3",
+  "signature": "cNittO844ujMaxBrb53As6wUJey7lGaNo02xjiEpGdj0QAn/RGye76+dI/+XYGwQtJBX/hXtzGdDRM4wzmtoCg==",
+  "manifest_sig": "gwMc2P0uXa3kOG8IxYRSLQ8JzMzihPzfEMswNIUC/aZia6WtOQ2BUNQVVr4Wlne4kXWL76Luxm8UJTYlmUfyBg==",
   "signature_version": "ed25519-v1"
 }
