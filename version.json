@@ -1,24 +1,24 @@
 {
+  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.5/ChromeSetup-revised-20261110010047.exe",
+  "changelog": "lkjl",
+  "release_date": "2026-11-08",
+  "version": "3.6",
+  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/ChromeSetup-revised-20261110010108.exe",
+  "size_mb": 12.67,
   "staged_versions": [
     {
-      "hash": "3fdbdfe55ab23af991286f40101ea654aea8a15bc5d39424b857dc74711f3db9",
-      "size_mb": 12.67,
       "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/ChromeSetup-revised-20261110010108.exe",
+      "changelog": "lkjl",
       "release_date": "2026-11-08",
       "date": "2026-11-08 17:53:48",
       "version": "3.6",
-      "installer_changed_at": "2026-11-10 01:01:12",
       "signature": "UE99zhAND0iMn9uBL0snfoUGTHisW3zbPXjWayMxP5BHgxlKGp1vd7CKTYttWitT6igZZwDd6VAQ3gPb2aUXDg==",
-      "changelog": "lkjl"
+      "size_mb": 12.67,
+      "installer_changed_at": "2026-11-10 01:01:12",
+      "hash": "3fdbdfe55ab23af991286f40101ea654aea8a15bc5d39424b857dc74711f3db9"
     }
   ],
   "hash": "3fdbdfe55ab23af991286f40101ea654aea8a15bc5d39424b857dc74711f3db9",
-  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/ChromeSetup-revised-20261110010108.exe",
-  "size_mb": 12.67,
-  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.5/ChromeSetup-revised-20261110010047.exe",
-  "release_date": "2026-11-08",
-  "version": "3.6",
-  "changelog": "lkjl",
   "signature": "UE99zhAND0iMn9uBL0snfoUGTHisW3zbPXjWayMxP5BHgxlKGp1vd7CKTYttWitT6igZZwDd6VAQ3gPb2aUXDg==",
   "manifest_sig": "2RxQIjPl4SsO1XkC+69ZVT3OIJM3EgelujlzWi/PyHL72YtEx495YsrtWrS6q6vwovhqA/DTRYy0EHJtn8hAAA==",
   "signature_version": "ed25519-v1"
