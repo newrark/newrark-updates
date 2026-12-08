@@ -1,25 +1,25 @@
 {
-  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.5/ChromeSetup-revised-20261110010047.exe",
+  "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
   "changelog": "lkjl",
   "release_date": "2026-11-08",
   "version": "3.6",
-  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/ChromeSetup-revised-20261110010108.exe",
-  "size_mb": 12.67,
+  "url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
+  "size_mb": 93.17,
   "staged_versions": [
     {
-      "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/ChromeSetup-revised-20261110010108.exe",
+      "download_url": "https://github.com/newrark/newrark-updates/releases/download/v3.6/Newrark_Setup-revised-20261208144658.exe",
       "changelog": "lkjl",
       "release_date": "2026-11-08",
       "date": "2026-11-08 17:53:48",
       "version": "3.6",
-      "signature": "UE99zhAND0iMn9uBL0snfoUGTHisW3zbPXjWayMxP5BHgxlKGp1vd7CKTYttWitT6igZZwDd6VAQ3gPb2aUXDg==",
-      "size_mb": 12.67,
-      "installer_changed_at": "2026-11-10 01:01:12",
-      "hash": "3fdbdfe55ab23af991286f40101ea654aea8a15bc5d39424b857dc74711f3db9"
+      "signature": "BefGwVadurvXVTpJKescoiiaj5uuPL3KjLaY9qZ9c1MgqSlMLt8LsEv09dRBnuIjHw43auwMKhJZ7lVpAFSfDQ==",
+      "size_mb": 93.17,
+      "installer_changed_at": "2026-12-08 14:47:32",
+      "hash": "7b0866dde2c0d0f37fa33cc6bbd23f30e024653b378eba5df804068cd8a9afef"
     }
   ],
-  "hash": "3fdbdfe55ab23af991286f40101ea654aea8a15bc5d39424b857dc74711f3db9",
-  "signature": "UE99zhAND0iMn9uBL0snfoUGTHisW3zbPXjWayMxP5BHgxlKGp1vd7CKTYttWitT6igZZwDd6VAQ3gPb2aUXDg==",
-  "manifest_sig": "2RxQIjPl4SsO1XkC+69ZVT3OIJM3EgelujlzWi/PyHL72YtEx495YsrtWrS6q6vwovhqA/DTRYy0EHJtn8hAAA==",
+  "hash": "7b0866dde2c0d0f37fa33cc6bbd23f30e024653b378eba5df804068cd8a9afef",
+  "signature": "BefGwVadurvXVTpJKescoiiaj5uuPL3KjLaY9qZ9c1MgqSlMLt8LsEv09dRBnuIjHw43auwMKhJZ7lVpAFSfDQ==",
+  "manifest_sig": "p9LuSEXSr5uErM1/t94LNOVM6sRjptGrehviPDLi8gPydtk60eCI3F7tbyfitmroDis/Cn9fNiStQNFOzRikCg==",
   "signature_version": "ed25519-v1"
 }
